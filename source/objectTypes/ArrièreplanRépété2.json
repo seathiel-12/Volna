@@ -1,0 +1,29 @@
+{
+	"name": "ArrièreplanRépété2",
+	"plugin-id": "TiledBg",
+	"sid": 657937741300627,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solide",
+			"sid": 818093891456350
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 2402,
+		"height": 800,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 6205263,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

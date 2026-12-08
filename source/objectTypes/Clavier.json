@@ -1,0 +1,12 @@
+{
+	"name": "Clavier",
+	"plugin-id": "Keyboard",
+	"sid": 266221321259785,
+	"singleglobal-inst": {
+		"type": "Clavier",
+		"properties": {},
+		"uid": 4,
+		"sid": 447590826309954,
+		"tags": ""
+	}
+}

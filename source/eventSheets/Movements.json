@@ -1,0 +1,613 @@
+{
+	"name": "Movements",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Clavier",
+					"sid": 296536366332653,
+					"parameters": {
+						"key": 65
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 382970811629981,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					}
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 170885556968618,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 860028157053857,
+					"parameters": {
+						"animation": "\"RunningUp-Back\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Wolf",
+					"sid": 292148080023047,
+					"parameters": {
+						"x": "Wolf.X-4"
+					}
+				}
+			],
+			"sid": 973625157034072
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 990431988789034,
+					"parameters": {
+						"key": 83
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 753940731918990,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 197549629293439,
+					"parameters": {
+						"animation": "\"SquittingBack\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 945782756089905
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Clavier",
+					"sid": 400498657163130,
+					"parameters": {
+						"key": 65
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 661649629309962,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					}
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 580401149355118,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 616485675190922,
+					"parameters": {
+						"animation": "\"SquittingWalk-Back\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Wolf",
+					"sid": 954839854569698,
+					"parameters": {
+						"x": "Wolf.X-2"
+					}
+				}
+			],
+			"sid": 879830210781119
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 157008771703781,
+					"parameters": {
+						"key": 68
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 771940139483087,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					}
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 471967602353812,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 691019924655069,
+					"parameters": {
+						"animation": "\"GetBack-squitting-ToRight\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 623473325241302
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 245004318094561,
+					"parameters": {
+						"key": 68
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 743443438486356,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					}
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 842784978928915,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 624489017992862,
+					"parameters": {
+						"animation": "\"GetBack-RunningUp-ToRight\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 849934803021288
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 811734447130549,
+					"parameters": {
+						"key": 83
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 299252517049370,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 695392904167113,
+					"parameters": {
+						"animation": "\"Squitting\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 565482372462087
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 451943897406880,
+					"parameters": {
+						"key": 65
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 946019339357596,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					},
+					"isInverted": true
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 855411096489474,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 654877617476946,
+					"parameters": {
+						"animation": "\"GetBack-squitting-ToLeft\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 602338873431539
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 686491493929728,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 857025297157282,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					},
+					"isInverted": true
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Clavier",
+					"sid": 239335184746780,
+					"parameters": {
+						"key": 68
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 103829580178089,
+					"parameters": {
+						"animation": "\"SquittingWalk\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Wolf",
+					"sid": 114472753186486,
+					"parameters": {
+						"x": "Wolf.X+2"
+					}
+				}
+			],
+			"sid": 245366826378142
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 758613159441485,
+					"parameters": {
+						"key": 65
+					}
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 558254610291866,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					},
+					"isInverted": true
+				},
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 284521123123157,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 696134302693674,
+					"parameters": {
+						"animation": "\"GetBack-RunningUp-ToLeft\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 849915466801698
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-animation-frame-tag",
+					"objectClass": "Wolf",
+					"sid": 751562370415227,
+					"parameters": {
+						"comparison": 0,
+						"tag": "\"squitting\""
+					},
+					"isInverted": true
+				},
+				{
+					"id": "is-boolean-instance-variable-set",
+					"objectClass": "Wolf",
+					"sid": 174770883281662,
+					"parameters": {
+						"instance-variable": "hasTurned"
+					},
+					"isInverted": true
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Clavier",
+					"sid": 440490369684594,
+					"parameters": {
+						"key": 68
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 389336713773906,
+					"parameters": {
+						"animation": "\"RunningUp\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Wolf",
+					"sid": 505105955699479,
+					"parameters": {
+						"x": "Wolf.X+4"
+					}
+				}
+			],
+			"sid": 358304652494749
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Clavier",
+					"sid": 415398449051939,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "simulate-control",
+					"objectClass": "Wolf",
+					"sid": 161453853737481,
+					"behaviorType": "Plateforme",
+					"parameters": {
+						"control": "jump"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 334584078591900,
+					"parameters": {
+						"animation": "\"Jumping\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 642233600988298
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-jumping",
+					"objectClass": "Wolf",
+					"sid": 597615616421022,
+					"behaviorType": "Plateforme"
+				}
+			],
+			"actions": [],
+			"sid": 115959288464599
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-animation-playing",
+					"objectClass": "Wolf",
+					"sid": 100321429668117,
+					"parameters": {
+						"animation": "\"GetBack-RunningUp-ToRight\""
+					}
+				},
+				{
+					"id": "is-animation-playing",
+					"objectClass": "Wolf",
+					"sid": 669109576176564,
+					"parameters": {
+						"animation": "\"GetBack-RunningUp-ToLeft\""
+					}
+				},
+				{
+					"id": "is-animation-playing",
+					"objectClass": "Wolf",
+					"sid": 891667194563286,
+					"parameters": {
+						"animation": "\"GetBack-squitting-ToLeft\""
+					}
+				},
+				{
+					"id": "is-animation-playing",
+					"objectClass": "Wolf",
+					"sid": 354256264010409,
+					"parameters": {
+						"animation": "\"GetBack-squitting-ToRight\""
+					}
+				}
+			],
+			"actions": [],
+			"sid": 586028882625845,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-animation-frame",
+							"objectClass": "Wolf",
+							"sid": 557407805320710,
+							"parameters": {
+								"comparison": 5,
+								"number": "7"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "toggle-boolean-instvar",
+							"objectClass": "Wolf",
+							"sid": 906946212096100,
+							"parameters": {
+								"instance-variable": "hasTurned"
+							}
+						}
+					],
+					"sid": 784638593684578
+				}
+			],
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-animation-finished",
+					"objectClass": "Wolf",
+					"sid": 206817551260467,
+					"parameters": {
+						"animation": "\"RunningUp\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 988061717967651,
+					"parameters": {
+						"animation": "\"RunningUp-WaitingUp\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 615443231973769
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-animation-finished",
+					"objectClass": "Wolf",
+					"sid": 122208419692839,
+					"parameters": {
+						"animation": "\"RunningUp-Back\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Wolf",
+					"sid": 678192350579888,
+					"parameters": {
+						"animation": "\"RunningUp-WaitingUp-Back\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 482378211939168
+		}
+	],
+	"sid": 332266689898570
+}
